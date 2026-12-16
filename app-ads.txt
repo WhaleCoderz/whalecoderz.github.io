@@ -10,6 +10,10 @@ rubiconproject.com, 22884, DIRECT, 0bfd66d529a55807
 #PUBMATIC
 pubmatic.com, 159856, DIRECT, 5d62403b186f2ace
 
+#OPENX
+openx.com, 687623473, DIRECT, 6a698e2ec38604c6
+openx.com, 687623473, RESELLER, 6a698e2ec38604c6
+
 #INMOBI
 inmobi.com, af57abffb1384d8d8f5b7cf0f1181159, DIRECT, 83e75a7ae333ca9d
 mintegral.com, 10003, RESELLER
